@@ -1,0 +1,9 @@
+beautifulsoup4
+requests
+pydantic
+playwright
+customtkinter
+python-dotenv
+
+# Optional (Gemini client)
+# google-generativeai

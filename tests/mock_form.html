@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mock Form for Selector Mapping Testing</title>
+    <style>
+        body { font-family: sans-serif; max-width: 600px; margin: 40px auto; padding: 20px; background: #f9f9f9; }
+        .form-section { background: white; padding: 20px; margin-bottom: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .form-section h3 { margin-top: 0; }
+        .form-group { margin-bottom: 15px; }
+        label { display: block; font-weight: bold; margin-bottom: 5px; }
+        input[type="text"], textarea { width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+        .radio-group, .checkbox-group { display: flex; flex-direction: column; gap: 8px; }
+        .radio-option, .checkbox-option { display: flex; align-items: center; gap: 8px; font-weight: normal; }
+        .radio-option label, .checkbox-option label { display: inline; font-weight: normal; margin: 0; }
+        .likert-row { display: flex; justify-content: space-between; align-items: center; margin-top: 10px; }
+        .likert-cell { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+    </style>
+</head>
+<body>
+    <h1>FormPilot Test Form</h1>
+    <form id="test-form">
+        <!-- Text Input (Short Answer) -->
+        <div class="form-section" id="section-name">
+            <h3>Contact Information</h3>
+            <div class="form-group">
+                <label for="input-fullname">Full Name</label>
+                <input type="text" id="input-fullname" name="fullname" placeholder="Enter your full name">
+            </div>
+            <div class="form-group">
+                <label for="input-email">Email Address</label>
+                <input type="text" id="input-email" name="email">
+            </div>
+        </div>
+
+        <!-- Textarea (Paragraph) -->
+        <div class="form-section" id="section-feedback">
+            <h3>Your Feedback</h3>
+            <div class="form-group">
+                <label for="text-experience">Please describe your experience</label>
+                <textarea id="text-experience" name="experience" rows="4"></textarea>
+            </div>
+        </div>
+
+        <!-- Radio Group (Multiple Choice) -->
+        <div class="form-section" id="section-hear-about-us">
+            <h3>How did you hear about us?</h3>
+            <div class="radio-group">
+                <div class="radio-option">
+                    <input type="radio" id="hear-search" name="hear_about" value="Search Engine">
+                    <label for="hear-search">Search Engine</label>
+                </div>
+                <div class="radio-option">
+                    <input type="radio" id="hear-social" name="hear_about" value="Social Media">
+                    <label for="hear-social">Social Media</label>
+                </div>
+                <div class="radio-option">
+                    <input type="radio" id="hear-friend" name="hear_about" value="Friend">
+                    <label for="hear-friend">Friend</label>
+                </div>
+            </div>
+        </div>
+
+        <!-- Checkbox Group (Multiple Select) -->
+        <div class="form-section" id="section-features">
+            <h3>Which features do you use?</h3>
+            <div class="checkbox-group">
+                <div class="checkbox-option">
+                    <input type="checkbox" id="feature-dashboard" name="features" value="Dashboard">
+                    <label for="feature-dashboard">Dashboard</label>
+                </div>
+                <div class="checkbox-option">
+                    <input type="checkbox" id="feature-export" name="features" value="Export">
+                    <label for="feature-export">Export</label>
+                </div>
+                <div class="checkbox-option">
+                    <input type="checkbox" id="feature-autofill" name="features" value="Autofill">
+                    <label for="feature-autofill">Autofill</label>
+                </div>
+            </div>
+        </div>
+
+        <!-- Likert Scale -->
+        <div class="form-section" id="section-likert">
+            <h3>Rate the responsiveness of the interface</h3>
+            <div class="likert-row">
+                <span>Poor</span>
+                <div class="likert-cell">
+                    <input type="radio" id="rate-1" name="responsiveness" value="1">
+                    <label for="rate-1">1</label>
+                </div>
+                <div class="likert-cell">
+                    <input type="radio" id="rate-2" name="responsiveness" value="2">
+                    <label for="rate-2">2</label>
+                </div>
+                <div class="likert-cell">
+                    <input type="radio" id="rate-3" name="responsiveness" value="3">
+                    <label for="rate-3">3</label>
+                </div>
+                <div class="likert-cell">
+                    <input type="radio" id="rate-4" name="responsiveness" value="4">
+                    <label for="rate-4">4</label>
+                </div>
+                <div class="likert-cell">
+                    <input type="radio" id="rate-5" name="responsiveness" value="5">
+                    <label for="rate-5">5</label>
+                </div>
+                <span>Excellent</span>
+            </div>
+        </div>
+
+        <button type="submit" id="btn-submit">Submit Responses</button>
+    </form>
+</body>
+</html>
